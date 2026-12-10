@@ -1,0 +1,19 @@
+
+{
+  "name": "dynamic-controls-selenium",
+  "version": "1.0.0",
+  "description": "Selenium Dynamic Controls Automation",
+  "main": "tests/dynamic-controls.test.js",
+  "scripts": {
+    "test": "node tests/dynamic-controls.test.js"
+  },
+  "keywords": [
+    "selenium",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.54.0"
+  }
+}
